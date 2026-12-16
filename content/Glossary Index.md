@@ -57,6 +57,8 @@ The specialized terms I use, A to Z, each defined in my own words and linked to 
 
 **Aquaculture and breeding mills** - Aquaculture is fish and shellfish farming; breeding mills are commercial operations that breed animals, such as dogs, in volume for sale. I believe both should end on day one. (standard meaning; site S9) ^g-aquaculture-and-breeding-mills
 
+**Artificial superintelligence (ASI)** - AI that surpasses human intelligence across nearly every field, beyond [[Glossary Index#^g-ai-agi|AGI]]. I believe ASI is inevitable and ought to be embraced, first because a defensive ASI is necessary ([[10. Bioethics, Progress, & Technology#Artificial Superintelligence and the Singularity|S10]]). (standard meaning; site S10) ^g-asi
+
 **Assimilationism** - The view that newcomers should adopt the host society's values and way of life. In my selection order, Western-values fit and assimilation come first and American labor needs second (S8). (standard meaning; site S2, S8) ^g-assimilationism
 
 **Assisted death** - A competent adult ending their own life with medical help. I believe it should be allowed, with safeguards. (standard meaning; site S7) ^g-assisted-death
@@ -189,7 +191,7 @@ The specialized terms I use, A to Z, each defined in my own words and linked to 
 
 **Default enrollment (opt-out defaults)** - Signing people up automatically while letting them leave freely. I would use it only where a person protects themselves, as with private disability insurance, retirement accounts, and index accounts, citing Madrian and Shea's finding that 401(k) participation rose from 37% to 86% under automatic enrollment. (site S5, S10) ^g-default-enrollment-opt-out-defaults
 
-**Defensive accelerationism** - A stance, often called "d/acc," that favors fast technological progress while giving priority to defensive technologies against catastrophic risk. It fits my view on AI: pro-AI, with AI regulated as an existential risk and a defensive AGI prepared (S10). (standard meaning) ^g-defensive-accelerationism
+**Defensive accelerationism** - A stance, often called "d/acc," that favors fast technological progress while giving priority to defensive technologies against catastrophic risk. It is the defensive side of my [[Glossary Index#^g-effective-accelerationism|effective accelerationism]]: I lean strongly toward effective accelerationism, not all-out but close to it, and defensive ASI comes first among my reasons for embracing ASI, with AI regulated as an existential risk ([[10. Bioethics, Progress, & Technology#Artificial Superintelligence and the Singularity|S10]]). (standard meaning) ^g-defensive-accelerationism
 
 **DEI** - Diversity, equity, and inclusion: programs that give weight to group identity in hiring, admissions, and training. I believe in no quotas or DEI. (standard meaning; site S7) ^g-dei
 
@@ -226,6 +228,8 @@ The specialized terms I use, A to Z, each defined in my own words and linked to 
 **Eco-modernism** - Environmentalism that relies on technology, growth, and dense energy sources like nuclear power to shrink human impact, instead of cutting consumption. Mine is "reliability first, no mandates, nuclear yes." (standard meaning; site S9) ^g-eco-modernism
 
 **Economic nationalism** - Using tariffs, mandates, and industrial policy to build up domestic industry. I prefer tax and regulatory relief to tariffs and mandates. (standard meaning) ^g-economic-nationalism
+
+**Effective accelerationism (e/acc)** - A stance, often called "e/acc," that favors speeding up technological progress. It is my main label for my view on progress: I lean strongly toward techno-optimism and effective accelerationism, not all-out but close to it, within sentient-rights limits. Its defensive side is [[Glossary Index#^g-defensive-accelerationism|defensive accelerationism]] (d/acc), which gives priority to defensive technologies such as defensive ASI ([[10. Bioethics, Progress, & Technology#Artificial Superintelligence and the Singularity|S10]]). (standard meaning; site S10) ^g-effective-accelerationism
 
 **Eighth Amendment** - The part of the U.S. Constitution that bans "cruel and unusual punishments" and excessive bail and fines. I believe it should be amended or abolished. (standard meaning; site S6) ^g-eighth-amendment
 
@@ -686,6 +690,8 @@ The specialized terms I use, A to Z, each defined in my own words and linked to 
 **Sharia** - Islamic law, drawn from the Quran and the example of Muhammad as interpreted by jurists, covering worship, family life, and crime. I protect private religious practice in the home, but I believe sharia should never be state law. (standard meaning; site S4) ^g-sharia
 
 **Side-constraint** - Robert Nozick's term for a limit on action that may not be crossed even to reach a good goal. As I write, rights are side-constraints, "not goals to maximize," and "Negative rights are side-constraints against interference and harm." (site Glossary (Negative rights); site S1; standard meaning) ^g-side-constraint
+
+**Singularity** - The point at which machine intelligence passes human intelligence and progress speeds up beyond what people can foresee. I expect and welcome it as part of my view that ASI is inevitable and ought to be embraced ([[10. Bioethics, Progress, & Technology#Artificial Superintelligence and the Singularity|S10]]). (standard meaning; site S10) ^g-singularity
 
 **SNAP** - The Supplemental Nutrition Assistance Program, often called food stamps. I believe it should be wound down, with phase-outs that honor current recipients. (standard meaning) ^g-snap
 

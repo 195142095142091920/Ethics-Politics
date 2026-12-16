@@ -196,6 +196,14 @@
    ]
   },
   {
+   "id": "g-asi",
+   "term": "Artificial superintelligence (ASI)",
+   "patterns": [
+    "ASI",
+    "i:artificial superintelligence"
+   ]
+  },
+  {
    "id": "g-assimilationism",
    "term": "Assimilationism",
    "patterns": [
@@ -821,6 +829,14 @@
    "term": "Economic nationalism",
    "patterns": [
     "i:economic nationalis[mt]s?"
+   ]
+  },
+  {
+   "id": "g-effective-accelerationism",
+   "term": "Effective accelerationism (e/acc)",
+   "patterns": [
+    "i:effective accelerationis[mt]s?",
+    "e/acc"
    ]
   },
   {
@@ -2582,6 +2598,13 @@
    "term": "Side-constraint",
    "patterns": [
     "i:side-constraints?"
+   ]
+  },
+  {
+   "id": "g-singularity",
+   "term": "Singularity",
+   "patterns": [
+    "i:singularity"
    ]
   },
   {
