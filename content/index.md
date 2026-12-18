@@ -346,7 +346,7 @@ Procreative liberty on cloning (John Robertson), against the bioconservatives (K
 
 Deontological and forfeiture-based, where most transhumanists are utilitarian
 
-- **[[10. Bioethics, Progress, & Technology#AI and Automation|AI and Automation]]:** I am pro-AI but treat it as a serious existential risk, so government should regulate it and prepare a defensive AGI.
+- **[[10. Bioethics, Progress, & Technology#AI and Automation|AI and Automation]]:** I am pro-AI but treat it as a serious existential risk, so government should regulate it and prepare a defensive ASI.
 - **[[10. Bioethics, Progress, & Technology#AI Sentience Determination|AI Sentience Determination]]:** AI sentience should be decided by scientific consensus, and sentient AI should get full rights.
 - **[[10. Bioethics, Progress, & Technology#Pandemics and Biosecurity|Pandemics and Biosecurity]]:** I reject vaccine mandates.
 - **[[10. Bioethics, Progress, & Technology#Genetic Engineering and CRISPR|Genetic Engineering and CRISPR]]:** Genes should be edited to remove negative traits, and designer babies are fine if rights are respected after sentience.
